@@ -1,0 +1,41 @@
+{
+  "name": "video-explainer-skill",
+  "version": "0.1.0",
+  "description": "Create narrated 1080p walkthrough videos from live websites and dashboard scene scripts.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gregfranc/video-explainer-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Gregfranc/video-explainer-skill/issues"
+  },
+  "homepage": "https://github.com/Gregfranc/video-explainer-skill#readme",
+  "keywords": [
+    "claude-code",
+    "codex",
+    "playwright",
+    "product-demo",
+    "screen-recording",
+    "video-generation"
+  ],
+  "type": "commonjs",
+  "bin": {
+    "video-explainer": "src/demo.js",
+    "video-explainer-login": "src/login.js",
+    "video-explainer-probe": "src/probe.js"
+  },
+  "scripts": {
+    "demo": "node src/demo.js",
+    "login": "node src/login.js",
+    "probe": "node src/probe.js",
+    "test": "node --test test/*.test.js",
+    "example": "node src/demo.js sample --voice=none"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}

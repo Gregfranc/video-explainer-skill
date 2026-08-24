@@ -1,0 +1,48 @@
+{
+  "name": "Sample website walkthrough",
+  "description": "A short silent tour that verifies the renderer on a public page.",
+  "viewport": { "width": 1280, "height": 720 },
+  "colorScheme": "light",
+  "scenes": [
+    {
+      "type": "title",
+      "text": "Video Explainer",
+      "subtitle": "Turn a live page into a repeatable walkthrough",
+      "durationMs": 1800
+    },
+    {
+      "type": "navigate",
+      "url": "https://example.com",
+      "waitForSelector": "h1",
+      "settleMs": 500
+    },
+    {
+      "type": "highlight",
+      "selector": "h1",
+      "durationMs": 1400,
+      "say": "Start by focusing the viewer on one clear idea."
+    },
+    {
+      "type": "zoom",
+      "selector": "body > div",
+      "scale": 1.5,
+      "holdMs": 900,
+      "say": "Use movement and zoom to keep a simple page visually active."
+    },
+    {
+      "type": "zoomOut"
+    },
+    {
+      "type": "caption",
+      "kicker": "Repeatable",
+      "text": "Edit the scene file and render again whenever the product changes.",
+      "durationMs": 1800
+    },
+    {
+      "type": "title",
+      "text": "Build your walkthrough",
+      "subtitle": "No manual video editing required",
+      "durationMs": 1800
+    }
+  ]
+}
